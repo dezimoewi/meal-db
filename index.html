@@ -5,20 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Meal DB</title>
     <link rel="stylesheet" href="./styles/styles.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
   </head>
+
   <body>
     <nav>
       <form class="input-container">
-        <input type="text" class="input" placeholder="Search ..." />
-        <div class='search-icon'>
-            <img src="./assets/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.png" alt="">
+        <input
+          type="text"
+          class="input"
+          id="searchInput"
+          placeholder="Search ..."
+        />
+        <div class="search-icon">
+          <img
+            src="./assets/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.png"
+            alt=""
+          />
         </div>
       </form>
 
@@ -31,24 +33,23 @@
 
     <main>
       <div class="container">
-        <div class="img">
-            <img src="./assets/sam-moghadam-yxZSAjyToP4-unsplash.jpg" alt="">
-        </div>
+        <div class="img" id="img"></div>
 
         <div class="content-container">
-          <h1>Food Name</h1>
-          <p class="info">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto
-            accusamus qui, numquam quaerat voluptates quidem, vel dolorum
-            adipisci cupiditate quae non cum consectetur similique maiores
-            quisquam praesentium voluptatem placeat alias!
+          <h1 class="title" id="title">Food Name</h1>
+
+          <p class="info" id="info">
+            No meal selected. Search something above.
           </p>
 
-          <button>$20 - Order Now</button>
+          <button class="main-btn">$20 - Order Now</button>
         </div>
       </div>
     </main>
-    <section class="ingridients"></section>
+
+    <section class="ingredients" id="ingredients">
+      <ul id="ingredientslist"></ul>
+    </section>
 
     <script src="./scripts/main.js"></script>
   </body>

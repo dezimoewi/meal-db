@@ -4,60 +4,58 @@
     box-sizing: border-box;
 }
 
- nav {
+nav {
     display: flex;
     justify-content: space-around;
     align-items: center;
     margin: 20px;
- }
+    flex-wrap: wrap;
+    gap: 10px;
+}
 
- .input-container {
+.input-container {
     display: flex;
     align-items: center;
-    border: 1px solid #DD0303;
+    border: 1px solid #e7e1e1;
     padding: 5px;
-    margin: 10px;
     width: 300px;
     height: 50px;
     border-radius: 50px;
     position: relative;
     transition: width 1.5s;
- }
+}
 
- .search-icon img {
+.search-icon img {
     position: absolute;
     right: 15px;
     bottom: 10px;
     width: 25px;
-    text-align: center;
-    margin: 0 auto;
     cursor: pointer;
- }
+}
 
- .input {
-    margin: 10px 50px;
-    margin-left: 20px;
+.input {
+    margin: 10px 50px 10px 20px;
     width: 100%;
-    color: #DD0303;
     border: none;
+    font-size: 16px;
     background: transparent;
     outline: none;
-    transition-delay: 0.5s;
- }
+}
 
- ul li {
+ul li {
     display: inline;
     margin-left: 40px;
     font-family: sans-serif;
- }
+    color: #0a0a0a;
+}
 
- main {
+main {
     display: flex;
     justify-content: center;
     align-items: center;
- }
+}
 
- .container {
+.container {
     width: 70%;
     padding: 3rem;
     box-shadow: 10px 10px 40px 5px #e0e0e0;
@@ -65,51 +63,159 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
- }
+    gap: 3rem;
+    flex-wrap: wrap;
+}
 
- .content-container  h1{
+.content-container h1 {
     font-family: sans-serif;
     font-size: 2rem;
-    color: #2c2c2c;
- }
+    color: #0e0e0e;
+}
 
- .content-container p {
+.content-container p {
     font-family: sans-serif;
     line-height: 1.4;
     margin-bottom: 2rem;
-    color: #444444;
-    width: 26rem;
- }
+    color: #050505;
+    max-width: 26rem;
+}
 
- .img img{
-    transform: translateX(-0px);
-    margin-top: 1rem;
-    height: 350px;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    width: 200px;
+#img {
     height: 200px;
+    width: 200px;
     border-radius: 100px;
- }
+    background-size: cover;
+    background-position: center;
+    margin-top: 1rem;
+}
 
- .ingridients {
+.ingredients {
     width: 80%;
     margin: 0 auto;
-    margin-top: 5rem;
-    padding: 50px;
- }
+    margin-top: 3rem;
+}
 
- .ingridients span {
-    display: flex;
-    flex-wrap: wrap;
-    list-style: none;
- }
-
- .ing {
-    padding: 20px;
-    border: 2px solid #DD0303;
+.ing {
+    padding: 10px;
+    border: 1px solid #DD0303;
     color: #DD0303;
     font-family: sans-serif;
     border-radius: 100px;
- }
+}
+
+#ingredientslist {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#ingredientslist li {
+    margin-top: 6px;
+}
+
+.main-btn {
+    border: none;
+    padding: 10px 20px;
+    color: #ffffff;
+    background-color: #DD0303;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* ---responsive to other screens---- */
+
+@media (max-width: 1024px) {
+    .container {
+        width: 85%;
+        padding: 2rem;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content-container p {
+        max-width: 100%;
+    }
+
+    ul li {
+        margin-left: 20px;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .input-container {
+        width: 90%;
+    }
+
+    ul li {
+        display: inline-block;
+        margin-left: 15px;
+        font-size: 14px;
+    }
+
+    .container {
+        width: 90%;
+        margin-top: 2rem;
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+    #img {
+        height: 150px;
+        width: 150px;
+        border-radius: 75px;
+    }
+
+    .content-container h1 {
+        font-size: 1.5rem;
+    }
+
+    .content-container p {
+        font-size: 15px;
+    }
+
+    #ingredientslist {
+        justify-content: center;
+    }
+
+    .ing {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+}
+
+/* Small phones */
+@media (max-width: 320px) {
+    .input-container {
+        height: 45px;
+    }
+
+    .input {
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 1rem;
+    }
+
+    #img {
+        height: 130px;
+        width: 130px;
+    }
+
+    .content-container h1 {
+        font-size: 1.3rem;
+    }
+
+    .main-btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
